@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_primary">#9333EA</color> <!-- Ungu Vivid -->
+    <color name="teal_dark">#6B21A8</color>   <!-- Ungu Tua -->
+    <color name="navy_primary">#4C1D95</color> <!-- Ungu Sangat Tua -->
+    <color name="surface_background">#F5F3FF</color> <!-- Putih Keunguan -->
+    <color name="surface_variant_light">#DDD6FE</color> <!-- Ungu Muda -->
+    <color name="error_red">#B91C1C</color>
+    <color name="white">#FFFFFF</color>
+</resources>
