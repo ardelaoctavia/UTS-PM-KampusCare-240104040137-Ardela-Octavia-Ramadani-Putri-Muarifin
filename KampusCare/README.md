@@ -8,9 +8,9 @@ Proyek ini dikerjakan untuk Ujian Tengah Semester (UTS) mata kuliah Pemrograman 
 
 | | |
 |---|---|
-| Nama | Noor Azkia Salsabila |
-| NIM | 240104040183 |
-| Kelas | TI 24 B |
+| Nama | Ardela Octavia Ramadani Putri Muarifin |
+| NIM | 240104040137 |
+| Kelas | TI 24 A |
 | Program Studi | Teknologi Informasi |
 | Fakultas | Dakwah dan Ilmu Komunikasi |
 | Universitas | Universitas Islam Negeri Antasari Banjarmasin |
